@@ -1,0 +1,15 @@
+{"event": "plan", "run": "demo", "obj": "x", "blocks": 2, "source": "A", "readers": ["C"]}
+{"run": "demo", "obj": "x", "node": "B", "boot": 1, "seq": 1, "mono_ms": 25, "event": "commit_tx", "idx": 0}
+{"run": "demo", "obj": "x", "node": "B", "boot": 1, "seq": 2, "mono_ms": 50, "event": "stored", "idx": 0}
+{"run": "demo", "obj": "x", "node": "C", "boot": 1, "seq": 1, "mono_ms": 25, "event": "stored", "idx": 0}
+{"run": "demo", "obj": "x", "node": "C", "boot": 1, "seq": 2, "mono_ms": 50, "event": "commit_tx", "idx": 0}
+{"run": "demo", "obj": "x", "node": "B", "boot": 1, "seq": 3, "mono_ms": 75, "event": "disconnect"}
+{"run": "demo", "obj": "x", "node": "B", "boot": 2, "seq": 1, "mono_ms": 25, "event": "reopen"}
+{"run": "demo", "obj": "x", "node": "B", "boot": 2, "seq": 2, "mono_ms": 50, "event": "resume"}
+{"run": "demo", "obj": "x", "node": "B", "boot": 2, "seq": 3, "mono_ms": 75, "event": "stored", "idx": 1}
+{"run": "demo", "obj": "x", "node": "B", "boot": 2, "seq": 4, "mono_ms": 100, "event": "commit_tx", "idx": 1}
+{"run": "demo", "obj": "x", "node": "C", "boot": 1, "seq": 3, "mono_ms": 75, "event": "stored", "idx": 1}
+{"run": "demo", "obj": "x", "node": "C", "boot": 1, "seq": 4, "mono_ms": 100, "event": "commit_tx", "idx": 1}
+{"run": "demo", "obj": "x", "node": "C", "boot": 1, "seq": 5, "mono_ms": 125, "event": "complete", "receipt_id": "r", "integrity_ok": true}
+{"run": "demo", "obj": "x", "node": "A", "boot": 1, "seq": 1, "mono_ms": 25, "event": "receipt_verified", "receipt_id": "r", "reader": "C", "signature_ok": true}
+{"run": "demo", "obj": "x", "node": "A", "boot": 1, "seq": 2, "mono_ms": 50, "event": "success"}

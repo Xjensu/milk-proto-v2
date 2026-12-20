@@ -1,0 +1,8 @@
+analytic 96 66 [ 3  5  7  9 12 15 21 24] 0.020826040109333532 0.9067521731586089
+matched [np.float64(0.0197), np.float64(0.7352), np.float64(0.4717), np.float64(0.9059)]
+flat [np.float64(0.9356), np.float64(0.1094), np.float64(0.6484), np.float64(0.0633)]
+shuffled [np.float64(0.0205), np.float64(0.0402), np.float64(0.0427), np.float64(0.0416)]
+opposite [np.float64(0.0208), np.float64(0.0), np.float64(0.0004), np.float64(0.0)]
+common [np.float64(0.0363), np.float64(0.778), np.float64(0.5357), np.float64(0.9106)]
+burst [np.float64(0.0972), np.float64(0.2816), np.float64(0.2245), np.float64(0.332)]
+short [np.float64(0.0), np.float64(0.0078), np.float64(0.024), np.float64(0.0)]

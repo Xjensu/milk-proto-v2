@@ -1,0 +1,5 @@
+pair_id,scenario,endpoint,threshold,deadline_s,a_status,a_s,b_status,b_s
+demo01,synthetic-group,t_last,2,900,ok,240,ok,110
+demo02,synthetic-group,t_last,2,900,ok,248,ok,125
+demo03,synthetic-group,t_last,2,900,ok,233,ok,118
+demo04,synthetic-group,t_last,2,900,ok,251,ok,105

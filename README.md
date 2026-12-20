@@ -30,3 +30,5 @@ The optional research suite has its own dependencies and storage requirements. I
 ## Project boundary
 
 Draft 00 specifies object integrity, scoped grants, resumable transfer and a small binary record set. Session negotiation, key delivery and full control-plane encodings are open. This repository does not ship a deployable messaging client. See [security boundaries](SECURITY.md) before implementing or testing with personal files.
+
+[MMP/2 · Research index](research/README.md)

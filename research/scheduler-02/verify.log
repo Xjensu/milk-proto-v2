@@ -1,0 +1,14 @@
+live 12 runs, 8 verified readers each
+endtoend 3 runs, 8 verified readers each
+Crash checks OK 160
+(5, 5, 4, 1) seconds hybrid 320.156 vs MDS saving (%) 0.0046
+(18, 5, 4, 1) seconds hybrid 204.524 vs MDS saving (%) 0.0071
+(24, 24, 4, 1) seconds hybrid 116.294 vs MDS saving (%) 17.6942
+batch_exact 20640
+double 36000
+online 108000
+guard 36000
+latency 4800
+radio 720000
+file10 840000
+file100 168000

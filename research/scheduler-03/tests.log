@@ -1,0 +1,14 @@
+test_control (test_relay.Test.test_control) ... ok
+test_counts (test_relay.Test.test_counts) ... ok
+test_legacy (test_relay.Test.test_legacy) ... ok
+test_limit (test_relay.Test.test_limit) ... ok
+test_lp (test_relay.Test.test_lp) ... ok
+test_radios (test_relay.Test.test_radios) ... ok
+test_seed (test_relay.Test.test_seed) ... ok
+test_strict (test_relay.Test.test_strict) ... ok
+test_zero (test_relay.Test.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.532s
+
+OK

@@ -15,7 +15,7 @@ for row in (research / 'SHA256SUMS').read_text().splitlines():
 for source in root.rglob('*.md'):
     if any(p.startswith('.') for p in source.relative_to(root).parts):
         continue
-    for target in re.findall(r'\]\(([^)]+)\)', source.read_text()):
+    for target in re.findall(r'\]\(([^)]+)\)', re.sub(r'^    .*$', '', source.read_text(), flags=re.M)):
         url = urlsplit(target)
         if not url.scheme and url.path and not (source.parent / unquote(url.path)).exists():
             raise SystemExit(f'Broken link: {source} -> {target}')
