@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/mmp2-core"]
+resolver = "2"
