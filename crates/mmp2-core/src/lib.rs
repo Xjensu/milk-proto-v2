@@ -1,5 +1,5 @@
 //! Platform-independent contracts for the experimental MMP/2 core.
-//! This crate does not yet implement transfer, framing, or authentication.
+//! Includes Draft 00 framing; transfer and authentication are not implemented.
 //! Contact and manifest identifiers must not be interchanged even though both
 //! contain 32 octets:
 //!
@@ -12,6 +12,7 @@
 
 mod ports;
 mod types;
+pub mod wire;
 
 pub use ports::{
     Clock, Contact, ContactError, Policy, PolicyDecision, StoreProbe, StoreProbeError,
