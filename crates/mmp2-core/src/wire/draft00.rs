@@ -18,7 +18,7 @@ use crate::{BlockIndex, ContactId, LeaseId, ManifestId, WireProfile};
 
 pub const HEADER_LEN: usize = 5;
 pub const MAX_BODY_LEN: usize = 262_597;
-pub const MAX_BLOCKS: u32 = 3_815;
+pub use crate::object::MAX_BLOCKS;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 #[repr(u8)]

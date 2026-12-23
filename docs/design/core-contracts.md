@@ -4,7 +4,7 @@ Status: accepted for this development branch. The Rust API is experimental.
 
 ## Decision
 
-Start with one dependency-free Rust library in a Cargo workspace. It uses
+Start with one dependency-free Rust library in a Cargo workspace (stage 01). Stage 03 adds two pinned portable verification libraries, described in [the object boundary](core-objects-draft00.md). It uses
 `#![no_std]` and forbids unsafe code; all system, runtime, network and storage
 drivers stay outside it. This is a compilation boundary, not a claim that future
 transfer code requires no RAM or that hardware has been validated.
@@ -38,12 +38,13 @@ implementation of MMP/2.
 With Rustup installed, from the repository root:
 
 ```sh
+cargo fetch --locked
 cargo test --workspace --locked --offline
 cargo fmt --all --check
 cargo clippy --workspace --all-targets --locked --offline -- -D warnings
 ```
 
-The pinned toolchain and components require a one-time download. Cross
+The pinned toolchain, components and locked dependencies require a one-time download. Cross
 `cargo check` checks the library for the Rust target without a native executable,
 Android NDK linking, an emulator or device tests. Rust 1.88.0 is a reproducible
 initial baseline, not a claim of the latest version or indefinite support.
