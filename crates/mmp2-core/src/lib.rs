@@ -1,5 +1,5 @@
 //! Platform-independent contracts for the experimental MMP/2 core.
-//! Includes Draft 00 framing and offline object verification; transfer and contact authentication are not implemented.
+//! Includes Draft 00 framing, object verification and deterministic transfer accounting; contact authentication and storage adapters are not implemented.
 //! Contact and manifest identifiers must not be interchanged even though both
 //! contain 32 octets:
 //!
@@ -12,6 +12,7 @@
 
 pub mod object;
 mod ports;
+pub mod transfer;
 mod types;
 pub mod wire;
 
